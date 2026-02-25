@@ -1,0 +1,7 @@
+# Title: Flixgamer03 custom blocklist
+#
+# This is not a list with all the bad hosts on the Internet
+# but rather hosts, I personally want to be blocked on
+# my network
+
+0.0.0.0 putty.org
